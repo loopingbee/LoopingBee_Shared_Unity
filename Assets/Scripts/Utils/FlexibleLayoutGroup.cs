@@ -205,19 +205,11 @@ namespace LoopingBee.Shared.Utils
 
             var minWidth = (cellSize.x * columns) + (calculatedSpacing.x * (columns - 1)) + padding.horizontal;
             var preferredWidth = (preferredCellWidth * columns) + (calculatedSpacing.x * (columns - 1)) + padding.horizontal;
-#if UNITY_6000_6_OR_NEWER
             SetLayoutInputForAxis(minWidth, LayoutUtility.DefaultMaxSize, preferredWidth, -1, 0);
-#else
-            SetLayoutInputForAxis(minWidth, preferredWidth, -1, 0);
-#endif
 
             var minHeight = (cellSize.y * rows) + (calculatedSpacing.y * (rows - 1)) + padding.vertical;
             var preferredHeight = (preferredCellHeight * rows) + (calculatedSpacing.y * (rows - 1)) + padding.vertical;
-#if UNITY_6000_6_OR_NEWER
             SetLayoutInputForAxis(minHeight, LayoutUtility.DefaultMaxSize, preferredHeight, -1, 1);
-#else
-            SetLayoutInputForAxis(minHeight, preferredHeight, -1, 1);
-#endif
         }
 
         public override void CalculateLayoutInputVertical()
