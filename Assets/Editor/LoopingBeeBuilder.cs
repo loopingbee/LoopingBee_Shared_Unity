@@ -11,6 +11,7 @@ namespace LoopingBee.Shared
             PlayerSettings.defaultWebScreenHeight = 600;
             PlayerSettings.runInBackground = false;
             PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Brotli;
+            PlayerSettings.WebGL.decompressionFallback = true;
             PlayerSettings.SplashScreen.show = false;
             PlayerSettings.WebGL.template = "PROJECT:Looping Bee";
             QualitySettings.SetQualityLevel(1, true);
